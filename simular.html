@@ -1,0 +1,21 @@
+
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>RobleBot v3.10 | Simulador</title><link rel="stylesheet" href="/styles.css"/></head>
+<body><header class="topbar"><div><h1>Simulador RobleBot v3.10.8</h1><p>Espera 4 segundos y agrupa varios mensajes</p></div><a class="btn ghost" href="/panel">Panel</a></header>
+<main class="layout narrow">
+<section class="card"><h2>Enviar mensaje</h2><label>Teléfono simulado</label><input id="phone" value="5492991234567"/><label>Nombre visible de WhatsApp</label><input id="profileName" value="Juan Pérez"/><label>Mensaje del cliente</label><textarea id="text" rows="5" placeholder="Ej: hola buenas tardes, quiero info de la promo. sigue disponible? se puede pagar en cuotas? soy de Pehuenia"></textarea><button onclick="send()">Enviar al bot</button><p class="hint">Para probar varios mensajes seguidos, enviá uno y antes de 4 segundos enviá otro. El bot los procesa juntos.</p></section>
+<section class="card"><h2>Respuesta del bot</h2><pre id="reply">Todavía no hay respuesta.</pre></section>
+<section class="card"><h2>Lead actualizado</h2><pre id="lead">{}</pre></section>
+</main>
+<script>
+async function send(){
+ const phone=document.getElementById("phone").value;
+ const text=document.getElementById("text").value;
+ const profileName=document.getElementById("profileName").value;
+ document.getElementById("reply").textContent="Esperando buffer de mensajes...";
+ const res=await fetch("/api/simular",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({phone,text,profileName})});
+ const data=await res.json();
+ if(data.reply && data.reply.trim()){ const rawReply=data.reply; const chunks=rawReply.split("\n\n<<<ROBLESPLIT>>>\n\n").map(m=>m.trim()).filter(Boolean); document.getElementById("reply").textContent=chunks.length<=1?rawReply:chunks.map((m,i)=>`Respuesta ${i+1}:\n${m}`).join("\n\n--------------------\n\n"); } else { document.getElementById("reply").textContent="Sin respuesta del bot. Queda para responder humano."; }
+ document.getElementById("lead").textContent=JSON.stringify(data.lead||{},null,2);
+ document.getElementById("text").value="";
+}
+</script></body></html>

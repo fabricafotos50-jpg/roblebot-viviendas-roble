@@ -1,0 +1,20 @@
+{
+  "name": "roblebot-webapp-v3-10-github-flat",
+  "version": "3.10.0",
+  "description": "RobleBot v3 - motor conversacional modular para Viviendas Roble",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon --ignore leads.json --ignore messages.json server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

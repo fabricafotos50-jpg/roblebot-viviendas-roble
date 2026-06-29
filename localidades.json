@@ -1,0 +1,466 @@
+[
+  {
+    "nombre": "Neuquén Capital",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Neuquén",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Plottier",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Centenario",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Senillosa",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Añelo",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "San Patricio del Chañar",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Vista Alegre",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Villa El Chocón",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Cutral Co",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Plaza Huincul",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Zapala",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Chos Malal",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Las Lajas",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Loncopué",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Aluminé",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Junín de los Andes",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "San Martín de los Andes",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Villa La Angostura",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Villa Pehuenia",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Pehuenia",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Caviahue",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Copahue",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Andacollo",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Las Ovejas",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Rincón de los Sauces",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Buta Ranquil",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "El Huecú",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "El Cholar",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Mariano Moreno",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Piedra del Águila",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Picún Leufú",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Las Coloradas",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Villa Traful",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Manzano Amargo",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Huinganco",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Tricao Malal",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Bajada del Agrio",
+    "provincia": "Neuquén"
+  },
+  {
+    "nombre": "Cipolletti",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "General Roca",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Roca",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Allen",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Fernández Oro",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Cinco Saltos",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Campo Grande",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Catriel",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Villa Regina",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Choele Choel",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Río Colorado",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Viedma",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "San Antonio Oeste",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Sierra Grande",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Bariloche",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "San Carlos de Bariloche",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "El Bolsón",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Dina Huapi",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Ingeniero Jacobacci",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Mainqué",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Cervantes",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Chichinales",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Godoy",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Ingeniero Huergo",
+    "provincia": "Río Negro"
+  },
+  {
+    "nombre": "Santa Rosa",
+    "provincia": "La Pampa"
+  },
+  {
+    "nombre": "General Pico",
+    "provincia": "La Pampa"
+  },
+  {
+    "nombre": "General Acha",
+    "provincia": "La Pampa"
+  },
+  {
+    "nombre": "25 de Mayo",
+    "provincia": "La Pampa"
+  },
+  {
+    "nombre": "Realicó",
+    "provincia": "La Pampa"
+  },
+  {
+    "nombre": "Toay",
+    "provincia": "La Pampa"
+  },
+  {
+    "nombre": "Eduardo Castex",
+    "provincia": "La Pampa"
+  },
+  {
+    "nombre": "Intendente Alvear",
+    "provincia": "La Pampa"
+  },
+  {
+    "nombre": "Puerto Madryn",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Trelew",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Rawson",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Comodoro Rivadavia",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Esquel",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Gaiman",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Dolavon",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Sarmiento",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Trevelin",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Lago Puelo",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "El Hoyo",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Epuyén",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Cholila",
+    "provincia": "Chubut"
+  },
+  {
+    "nombre": "Caleta Olivia",
+    "provincia": "Santa Cruz"
+  },
+  {
+    "nombre": "Pico Truncado",
+    "provincia": "Santa Cruz"
+  },
+  {
+    "nombre": "Las Heras",
+    "provincia": "Santa Cruz"
+  },
+  {
+    "nombre": "Río Gallegos",
+    "provincia": "Santa Cruz"
+  },
+  {
+    "nombre": "El Calafate",
+    "provincia": "Santa Cruz"
+  },
+  {
+    "nombre": "Puerto Deseado",
+    "provincia": "Santa Cruz"
+  },
+  {
+    "nombre": "Puerto San Julián",
+    "provincia": "Santa Cruz"
+  },
+  {
+    "nombre": "Perito Moreno",
+    "provincia": "Santa Cruz"
+  },
+  {
+    "nombre": "Los Antiguos",
+    "provincia": "Santa Cruz"
+  },
+  {
+    "nombre": "Ushuaia",
+    "provincia": "Tierra del Fuego"
+  },
+  {
+    "nombre": "Río Grande",
+    "provincia": "Tierra del Fuego"
+  },
+  {
+    "nombre": "Tolhuin",
+    "provincia": "Tierra del Fuego"
+  },
+  {
+    "nombre": "Mendoza",
+    "provincia": "Mendoza"
+  },
+  {
+    "nombre": "Godoy Cruz",
+    "provincia": "Mendoza"
+  },
+  {
+    "nombre": "Guaymallén",
+    "provincia": "Mendoza"
+  },
+  {
+    "nombre": "Las Heras",
+    "provincia": "Mendoza"
+  },
+  {
+    "nombre": "Luján de Cuyo",
+    "provincia": "Mendoza"
+  },
+  {
+    "nombre": "Maipú",
+    "provincia": "Mendoza"
+  },
+  {
+    "nombre": "San Rafael",
+    "provincia": "Mendoza"
+  },
+  {
+    "nombre": "General Alvear",
+    "provincia": "Mendoza"
+  },
+  {
+    "nombre": "Malargüe",
+    "provincia": "Mendoza"
+  },
+  {
+    "nombre": "Bahía Blanca",
+    "provincia": "Buenos Aires Sur"
+  },
+  {
+    "nombre": "Punta Alta",
+    "provincia": "Buenos Aires Sur"
+  },
+  {
+    "nombre": "Tornquist",
+    "provincia": "Buenos Aires Sur"
+  },
+  {
+    "nombre": "Coronel Suárez",
+    "provincia": "Buenos Aires Sur"
+  },
+  {
+    "nombre": "Tres Arroyos",
+    "provincia": "Buenos Aires Sur"
+  },
+  {
+    "nombre": "Monte Hermoso",
+    "provincia": "Buenos Aires Sur"
+  },
+  {
+    "nombre": "Carmen de Patagones",
+    "provincia": "Buenos Aires Sur"
+  },
+  {
+    "nombre": "Necochea",
+    "provincia": "Buenos Aires Sur"
+  },
+  {
+    "nombre": "Mar del Plata",
+    "provincia": "Buenos Aires Sur"
+  },
+  {
+    "nombre": "Tandil",
+    "provincia": "Buenos Aires Sur"
+  },
+  {
+    "nombre": "Olavarría",
+    "provincia": "Buenos Aires Sur"
+  },
+  {
+    "nombre": "Azul",
+    "provincia": "Buenos Aires Sur"
+  }
+]
